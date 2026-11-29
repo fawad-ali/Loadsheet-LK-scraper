@@ -1,0 +1,25 @@
+{
+  "scrape_date": "2026-11-28",
+  "target_date": "Nov 28, 2026",
+  "loadsheets": [
+    {
+      "loadsheet_number": "LDS-9JD2H584568",
+      "summary": {
+        "total_orders": 10,
+        "total_invoice_payment": "31534.00",
+        "order_ref_numbers": [
+          "LK-6171",
+          "LK-6172",
+          "LK-6173",
+          "LK-6175",
+          "LK-6176",
+          "LK-6177",
+          "LK-6178",
+          "LK-6179",
+          "LK-6180",
+          "LK-6181"
+        ]
+      }
+    }
+  ]
+}
