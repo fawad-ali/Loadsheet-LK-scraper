@@ -1,0 +1,30 @@
+{
+  "scrape_date": "2026-11-30",
+  "target_date": "Nov 30, 2026",
+  "loadsheets": [
+    {
+      "loadsheet_number": "LDS-BQVHR412327",
+      "summary": {
+        "total_orders": 15,
+        "total_invoice_payment": "52248.00",
+        "order_ref_numbers": [
+          "LK-6174",
+          "LK-6182",
+          "LK-6183",
+          "LK-6184",
+          "LK-6185",
+          "LK-6186",
+          "LK-6187",
+          "LK-6188",
+          "LK-6189",
+          "LK-6190",
+          "LK-6191",
+          "LK-6192",
+          "LK-6193",
+          "LK-6194",
+          "LK-6195"
+        ]
+      }
+    }
+  ]
+}
