@@ -1,0 +1,27 @@
+{
+  "scrape_date": "2026-12-03",
+  "target_date": "Dec 3, 2026",
+  "loadsheets": [
+    {
+      "loadsheet_number": "LDS-MTPTK483229",
+      "summary": {
+        "total_orders": 12,
+        "total_invoice_payment": "55895.00",
+        "order_ref_numbers": [
+          "LK-5976",
+          "LK-6134",
+          "LK-6221",
+          "LK-6222",
+          "LK-6223",
+          "LK-6224",
+          "LK-6225",
+          "LK-6226",
+          "LK-6227",
+          "LK-6228",
+          "LK-6229",
+          "LK-6230"
+        ]
+      }
+    }
+  ]
+}
