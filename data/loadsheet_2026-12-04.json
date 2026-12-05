@@ -1,0 +1,20 @@
+{
+  "scrape_date": "2026-12-04",
+  "target_date": "Dec 4, 2026",
+  "loadsheets": [
+    {
+      "loadsheet_number": "LDS-Y50UX465020",
+      "summary": {
+        "total_orders": 5,
+        "total_invoice_payment": "33344.00",
+        "order_ref_numbers": [
+          "LK-6220",
+          "LK-6232",
+          "LK-6234",
+          "LK-6235",
+          "LK-6236"
+        ]
+      }
+    }
+  ]
+}
