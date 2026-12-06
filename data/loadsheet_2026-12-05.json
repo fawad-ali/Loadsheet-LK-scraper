@@ -1,0 +1,26 @@
+{
+  "scrape_date": "2026-12-05",
+  "target_date": "Dec 5, 2026",
+  "loadsheets": [
+    {
+      "loadsheet_number": "LDS-MZIKL471220",
+      "summary": {
+        "total_orders": 11,
+        "total_invoice_payment": "41380.00",
+        "order_ref_numbers": [
+          "LK-6231",
+          "LK-6237",
+          "LK-6238",
+          "LK-6239",
+          "LK-6240",
+          "LK-6241",
+          "LK-6242",
+          "LK-6243",
+          "LK-6244",
+          "LK-6246",
+          "LK-6248"
+        ]
+      }
+    }
+  ]
+}
