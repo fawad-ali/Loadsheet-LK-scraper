@@ -1,0 +1,25 @@
+{
+  "scrape_date": "2026-12-07",
+  "target_date": "Dec 7, 2026",
+  "loadsheets": [
+    {
+      "loadsheet_number": "LDS-6UJP1617487",
+      "summary": {
+        "total_orders": 10,
+        "total_invoice_payment": "23199.00",
+        "order_ref_numbers": [
+          "LK-6249",
+          "LK-6251",
+          "LK-6252",
+          "LK-6253",
+          "LK-6256",
+          "LK-6257",
+          "LK-6260",
+          "LK-6261",
+          "LK-6262",
+          "LK-6263"
+        ]
+      }
+    }
+  ]
+}
