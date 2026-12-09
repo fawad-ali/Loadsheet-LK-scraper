@@ -1,0 +1,26 @@
+{
+  "scrape_date": "2026-12-08",
+  "target_date": "Dec 8, 2026",
+  "loadsheets": [
+    {
+      "loadsheet_number": "LDS-GDWIM728823",
+      "summary": {
+        "total_orders": 11,
+        "total_invoice_payment": "57181.00",
+        "order_ref_numbers": [
+          "LK-6264",
+          "LK-6267",
+          "LK-6268",
+          "LK-6269",
+          "LK-6270",
+          "LK-6271",
+          "LK-6272",
+          "LK-6274",
+          "LK-6275",
+          "LK-6276",
+          "LK-6277"
+        ]
+      }
+    }
+  ]
+}
