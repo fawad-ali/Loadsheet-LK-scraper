@@ -1,0 +1,25 @@
+{
+  "scrape_date": "2026-12-10",
+  "target_date": "Dec 10, 2026",
+  "loadsheets": [
+    {
+      "loadsheet_number": "LDS-28TLR566309",
+      "summary": {
+        "total_orders": 10,
+        "total_invoice_payment": "36132.00",
+        "order_ref_numbers": [
+          "LK-6254",
+          "LK-6287",
+          "LK-6288",
+          "LK-6289",
+          "LK-6290",
+          "LK-6291",
+          "LK-6292",
+          "LK-6293",
+          "LK-6294",
+          "LK-6295"
+        ]
+      }
+    }
+  ]
+}
