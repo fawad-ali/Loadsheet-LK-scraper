@@ -1,0 +1,23 @@
+{
+  "scrape_date": "2026-12-11",
+  "target_date": "Dec 11, 2026",
+  "loadsheets": [
+    {
+      "loadsheet_number": "LDS-Z7CXT401847",
+      "summary": {
+        "total_orders": 8,
+        "total_invoice_payment": "35447.00",
+        "order_ref_numbers": [
+          "LK-6297",
+          "LK-6298",
+          "LK-6299",
+          "LK-6300",
+          "LK-6301",
+          "LK-6302",
+          "LK-6303",
+          "LK-6304"
+        ]
+      }
+    }
+  ]
+}
