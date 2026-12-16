@@ -1,0 +1,24 @@
+{
+  "scrape_date": "2026-12-15",
+  "target_date": "Dec 15, 2026",
+  "loadsheets": [
+    {
+      "loadsheet_number": "LDS-QOM51837672",
+      "summary": {
+        "total_orders": 9,
+        "total_invoice_payment": "42314.00",
+        "order_ref_numbers": [
+          "LK-6331",
+          "LK-6332",
+          "LK-6333",
+          "LK-6334",
+          "LK-6335",
+          "LK-6336",
+          "LK-6337",
+          "LK-6338",
+          "LK-6339"
+        ]
+      }
+    }
+  ]
+}
