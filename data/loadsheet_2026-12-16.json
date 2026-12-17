@@ -1,0 +1,24 @@
+{
+  "scrape_date": "2026-12-16",
+  "target_date": "Dec 16, 2026",
+  "loadsheets": [
+    {
+      "loadsheet_number": "LDS-3P7DQ423555",
+      "summary": {
+        "total_orders": 9,
+        "total_invoice_payment": "46897.00",
+        "order_ref_numbers": [
+          "LK-6341",
+          "LK-6342",
+          "LK-6343",
+          "LK-6344",
+          "LK-6345",
+          "LK-6346",
+          "LK-6347",
+          "LK-6348",
+          "LK-6350"
+        ]
+      }
+    }
+  ]
+}
