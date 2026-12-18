@@ -1,0 +1,21 @@
+{
+  "scrape_date": "2026-12-17",
+  "target_date": "Dec 17, 2026",
+  "loadsheets": [
+    {
+      "loadsheet_number": "LDS-OLT3V266615",
+      "summary": {
+        "total_orders": 6,
+        "total_invoice_payment": "37992.00",
+        "order_ref_numbers": [
+          "LK-6351",
+          "LK-6352",
+          "LK-6353",
+          "LK-6354",
+          "LK-6355",
+          "LK-6356"
+        ]
+      }
+    }
+  ]
+}
