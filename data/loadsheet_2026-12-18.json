@@ -1,0 +1,19 @@
+{
+  "scrape_date": "2026-12-18",
+  "target_date": "Dec 18, 2026",
+  "loadsheets": [
+    {
+      "loadsheet_number": "LDS-YTGAU843438",
+      "summary": {
+        "total_orders": 4,
+        "total_invoice_payment": "15148.00",
+        "order_ref_numbers": [
+          "LK-6357",
+          "LK-6358",
+          "LK-6359",
+          "LK-6360"
+        ]
+      }
+    }
+  ]
+}
