@@ -1,0 +1,20 @@
+{
+  "scrape_date": "2026-12-19",
+  "target_date": "Dec 19, 2026",
+  "loadsheets": [
+    {
+      "loadsheet_number": "LDS-0350K499671",
+      "summary": {
+        "total_orders": 5,
+        "total_invoice_payment": "29596.00",
+        "order_ref_numbers": [
+          "LK-6361",
+          "LK-6362",
+          "LK-6363",
+          "LK-6365",
+          "LK-6366"
+        ]
+      }
+    }
+  ]
+}
