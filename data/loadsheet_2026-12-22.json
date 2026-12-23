@@ -1,0 +1,23 @@
+{
+  "scrape_date": "2026-12-22",
+  "target_date": "Dec 22, 2026",
+  "loadsheets": [
+    {
+      "loadsheet_number": "LDS-M9IR3620424",
+      "summary": {
+        "total_orders": 8,
+        "total_invoice_payment": "32946.00",
+        "order_ref_numbers": [
+          "LK-6380",
+          "LK-6381",
+          "LK-6382",
+          "LK-6385",
+          "LK-6386",
+          "LK-6387",
+          "LK-6388",
+          "LK-6389"
+        ]
+      }
+    }
+  ]
+}
