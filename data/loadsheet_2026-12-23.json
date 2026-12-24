@@ -1,0 +1,22 @@
+{
+  "scrape_date": "2026-12-23",
+  "target_date": "Dec 23, 2026",
+  "loadsheets": [
+    {
+      "loadsheet_number": "LDS-ASKLT715398",
+      "summary": {
+        "total_orders": 7,
+        "total_invoice_payment": "27798.00",
+        "order_ref_numbers": [
+          "LK-6390",
+          "LK-6391",
+          "LK-6393",
+          "LK-6394",
+          "LK-6395",
+          "LK-6397",
+          "LK-6398"
+        ]
+      }
+    }
+  ]
+}
