@@ -1,0 +1,26 @@
+{
+  "scrape_date": "2026-12-24",
+  "target_date": "Dec 24, 2026",
+  "loadsheets": [
+    {
+      "loadsheet_number": "LDS-71OFH268820",
+      "summary": {
+        "total_orders": 11,
+        "total_invoice_payment": "38093.00",
+        "order_ref_numbers": [
+          "LK-6399",
+          "LK-6400",
+          "LK-6401",
+          "LK-6403",
+          "LK-6404",
+          "LK-6405",
+          "LK-6407",
+          "LK-6408",
+          "LK-6411",
+          "LK-6412",
+          "LK-6413"
+        ]
+      }
+    }
+  ]
+}
