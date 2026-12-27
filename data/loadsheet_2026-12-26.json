@@ -1,0 +1,29 @@
+{
+  "scrape_date": "2026-12-26",
+  "target_date": "Dec 26, 2026",
+  "loadsheets": [
+    {
+      "loadsheet_number": "LDS-EXL5V164036",
+      "summary": {
+        "total_orders": 14,
+        "total_invoice_payment": "92140.00",
+        "order_ref_numbers": [
+          "LK-6364",
+          "LK-6414",
+          "LK-6415",
+          "LK-6416",
+          "LK-6418",
+          "LK-6419",
+          "LK-6420",
+          "LK-6421",
+          "LK-6422",
+          "LK-6423",
+          "LK-6424",
+          "LK-6425",
+          "LK-6426",
+          "LK-6427"
+        ]
+      }
+    }
+  ]
+}
