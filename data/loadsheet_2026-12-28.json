@@ -1,0 +1,25 @@
+{
+  "scrape_date": "2026-12-28",
+  "target_date": "Dec 28, 2026",
+  "loadsheets": [
+    {
+      "loadsheet_number": "LDS-HZUY1549530",
+      "summary": {
+        "total_orders": 10,
+        "total_invoice_payment": "48529.00",
+        "order_ref_numbers": [
+          "LK-6428",
+          "LK-6429",
+          "LK-6430",
+          "LK-6431",
+          "LK-6432",
+          "LK-6433",
+          "LK-6434",
+          "LK-6442",
+          "LK-6443",
+          "LK-6444"
+        ]
+      }
+    }
+  ]
+}
