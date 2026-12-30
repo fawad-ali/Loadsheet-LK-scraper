@@ -1,0 +1,25 @@
+{
+  "scrape_date": "2026-12-29",
+  "target_date": "Dec 29, 2026",
+  "loadsheets": [
+    {
+      "loadsheet_number": "LDS-4W2MG162914",
+      "summary": {
+        "total_orders": 10,
+        "total_invoice_payment": "38519.00",
+        "order_ref_numbers": [
+          "LK-6447",
+          "LK-6448",
+          "LK-6449",
+          "LK-6450",
+          "LK-6451",
+          "LK-6452",
+          "LK-6453",
+          "LK-6454",
+          "LK-6455",
+          "LK-6457"
+        ]
+      }
+    }
+  ]
+}
