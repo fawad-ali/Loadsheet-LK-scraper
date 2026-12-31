@@ -1,0 +1,28 @@
+{
+  "scrape_date": "2026-12-30",
+  "target_date": "Dec 30, 2026",
+  "loadsheets": [
+    {
+      "loadsheet_number": "LDS-UQ74L371977",
+      "summary": {
+        "total_orders": 13,
+        "total_invoice_payment": "40814.00",
+        "order_ref_numbers": [
+          "LK-6459",
+          "LK-6460",
+          "LK-6461",
+          "LK-6462",
+          "LK-6463",
+          "LK-6464",
+          "LK-6465",
+          "LK-6466",
+          "LK-6467",
+          "LK-6468",
+          "LK-6469",
+          "LK-6470",
+          "LK-6471"
+        ]
+      }
+    }
+  ]
+}
