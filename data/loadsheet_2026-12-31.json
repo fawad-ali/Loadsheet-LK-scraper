@@ -1,0 +1,24 @@
+{
+  "scrape_date": "2026-12-31",
+  "target_date": "Dec 31, 2026",
+  "loadsheets": [
+    {
+      "loadsheet_number": "LDS-84S71667426",
+      "summary": {
+        "total_orders": 9,
+        "total_invoice_payment": "46469.00",
+        "order_ref_numbers": [
+          "LK-6402",
+          "LK-6458",
+          "LK-6472",
+          "LK-6473",
+          "LK-6474",
+          "LK-6475",
+          "LK-6476",
+          "LK-6477",
+          "LK-6478"
+        ]
+      }
+    }
+  ]
+}
