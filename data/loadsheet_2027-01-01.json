@@ -1,0 +1,21 @@
+{
+  "scrape_date": "2027-01-01",
+  "target_date": "Jan 1, 2027",
+  "loadsheets": [
+    {
+      "loadsheet_number": "LDS-5NEJ9366689",
+      "summary": {
+        "total_orders": 6,
+        "total_invoice_payment": "39297.00",
+        "order_ref_numbers": [
+          "LK-6488",
+          "LK-6489",
+          "LK-6490",
+          "LK-6491",
+          "LK-6492",
+          "LK-6495"
+        ]
+      }
+    }
+  ]
+}
